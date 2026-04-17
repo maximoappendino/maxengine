@@ -1,0 +1,4 @@
+/home/maximo/000/maxengine/build/CMakeFiles/VulkanTest.dir
+/home/maximo/000/maxengine/build/CMakeFiles/Shaders.dir
+/home/maximo/000/maxengine/build/CMakeFiles/edit_cache.dir
+/home/maximo/000/maxengine/build/CMakeFiles/rebuild_cache.dir
