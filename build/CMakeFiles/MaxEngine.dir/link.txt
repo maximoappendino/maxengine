@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/MaxEngine.dir/link.d CMakeFiles/MaxEngine.dir/main.cpp.o -o MaxEngine  -Wl,-rpath,/home/maximo/000/vulkanSDK/1.4.341.1/x86_64/lib libmaxengine_game.a libmaxengine_engine.a /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/lib/libvulkan.so /usr/lib64/libglfw.so.3.4

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/maximo/000/maxengine
+CMAKE_SOURCE_DIR = /home/maximo/GitHub/maximoappendino/maxengine
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/maximo/000/maxengine/build
+CMAKE_BINARY_DIR = /home/maximo/GitHub/maximoappendino/maxengine/build
 
 # Utility rule file for Shaders.
 
@@ -66,23 +66,25 @@ include CMakeFiles/Shaders.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/Shaders.dir/progress.make
 
-CMakeFiles/Shaders: /home/maximo/000/maxengine/shaders/vert.spv
-CMakeFiles/Shaders: /home/maximo/000/maxengine/shaders/frag.spv
+CMakeFiles/Shaders: shaders/vert.spv
+CMakeFiles/Shaders: shaders/frag.spv
 
-/home/maximo/000/maxengine/shaders/frag.spv: /home/maximo/000/maxengine/shaders/shader.frag
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/maximo/000/maxengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Compiling fragment shader"
-	/home/maximo/000/vulkanSDK/1.4.341.1/x86_64/bin/glslc /home/maximo/000/maxengine/shaders/shader.frag -o /home/maximo/000/maxengine/shaders/frag.spv
+shaders/frag.spv: /home/maximo/GitHub/maximoappendino/maxengine/shaders/shader.frag
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Compiling fragment shader"
+	/usr/bin/cmake -E make_directory /home/maximo/GitHub/maximoappendino/maxengine/build/shaders
+	/home/maximo/000/vulkanSDK/1.4.341.1/x86_64/bin/glslc /home/maximo/GitHub/maximoappendino/maxengine/shaders/shader.frag -o /home/maximo/GitHub/maximoappendino/maxengine/build/shaders/frag.spv
 
-/home/maximo/000/maxengine/shaders/vert.spv: /home/maximo/000/maxengine/shaders/shader.vert
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/maximo/000/maxengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Compiling vertex shader"
-	/home/maximo/000/vulkanSDK/1.4.341.1/x86_64/bin/glslc /home/maximo/000/maxengine/shaders/shader.vert -o /home/maximo/000/maxengine/shaders/vert.spv
+shaders/vert.spv: /home/maximo/GitHub/maximoappendino/maxengine/shaders/shader.vert
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Compiling vertex shader"
+	/usr/bin/cmake -E make_directory /home/maximo/GitHub/maximoappendino/maxengine/build/shaders
+	/home/maximo/000/vulkanSDK/1.4.341.1/x86_64/bin/glslc /home/maximo/GitHub/maximoappendino/maxengine/shaders/shader.vert -o /home/maximo/GitHub/maximoappendino/maxengine/build/shaders/vert.spv
 
 CMakeFiles/Shaders.dir/codegen:
 .PHONY : CMakeFiles/Shaders.dir/codegen
 
 Shaders: CMakeFiles/Shaders
-Shaders: /home/maximo/000/maxengine/shaders/frag.spv
-Shaders: /home/maximo/000/maxengine/shaders/vert.spv
+Shaders: shaders/frag.spv
+Shaders: shaders/vert.spv
 Shaders: CMakeFiles/Shaders.dir/build.make
 .PHONY : Shaders
 
@@ -95,6 +97,6 @@ CMakeFiles/Shaders.dir/clean:
 .PHONY : CMakeFiles/Shaders.dir/clean
 
 CMakeFiles/Shaders.dir/depend:
-	cd /home/maximo/000/maxengine/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/maximo/000/maxengine /home/maximo/000/maxengine /home/maximo/000/maxengine/build /home/maximo/000/maxengine/build /home/maximo/000/maxengine/build/CMakeFiles/Shaders.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/maximo/GitHub/maximoappendino/maxengine/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/maximo/GitHub/maximoappendino/maxengine /home/maximo/GitHub/maximoappendino/maxengine /home/maximo/GitHub/maximoappendino/maxengine/build /home/maximo/GitHub/maximoappendino/maxengine/build /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles/Shaders.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/Shaders.dir/depend
 

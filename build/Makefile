@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/maximo/000/maxengine
+CMAKE_SOURCE_DIR = /home/maximo/GitHub/maximoappendino/maxengine
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/maximo/000/maxengine/build
+CMAKE_BINARY_DIR = /home/maximo/GitHub/maximoappendino/maxengine/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/000/maxengine/build/CMakeFiles /home/maximo/000/maxengine/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles /home/maximo/GitHub/maximoappendino/maxengine/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/000/maxengine/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -117,17 +117,43 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named VulkanTest
+# Target rules for targets named maxengine_engine
 
 # Build rule for target.
-VulkanTest: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 VulkanTest
-.PHONY : VulkanTest
+maxengine_engine: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 maxengine_engine
+.PHONY : maxengine_engine
 
 # fast build rule for target.
-VulkanTest/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/build
-.PHONY : VulkanTest/fast
+maxengine_engine/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/build
+.PHONY : maxengine_engine/fast
+
+#=============================================================================
+# Target rules for targets named maxengine_game
+
+# Build rule for target.
+maxengine_game: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 maxengine_game
+.PHONY : maxengine_game
+
+# fast build rule for target.
+maxengine_game/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/build
+.PHONY : maxengine_game/fast
+
+#=============================================================================
+# Target rules for targets named MaxEngine
+
+# Build rule for target.
+MaxEngine: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 MaxEngine
+.PHONY : MaxEngine
+
+# fast build rule for target.
+MaxEngine/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/build
+.PHONY : MaxEngine/fast
 
 #=============================================================================
 # Target rules for targets named Shaders
@@ -142,12 +168,348 @@ Shaders/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Shaders.dir/build.make CMakeFiles/Shaders.dir/build
 .PHONY : Shaders/fast
 
+engine/core/Application.o: engine/core/Application.cpp.o
+.PHONY : engine/core/Application.o
+
+# target to build an object file
+engine/core/Application.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Application.cpp.o
+.PHONY : engine/core/Application.cpp.o
+
+engine/core/Application.i: engine/core/Application.cpp.i
+.PHONY : engine/core/Application.i
+
+# target to preprocess a source file
+engine/core/Application.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Application.cpp.i
+.PHONY : engine/core/Application.cpp.i
+
+engine/core/Application.s: engine/core/Application.cpp.s
+.PHONY : engine/core/Application.s
+
+# target to generate assembly for a file
+engine/core/Application.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Application.cpp.s
+.PHONY : engine/core/Application.cpp.s
+
+engine/core/Log.o: engine/core/Log.cpp.o
+.PHONY : engine/core/Log.o
+
+# target to build an object file
+engine/core/Log.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Log.cpp.o
+.PHONY : engine/core/Log.cpp.o
+
+engine/core/Log.i: engine/core/Log.cpp.i
+.PHONY : engine/core/Log.i
+
+# target to preprocess a source file
+engine/core/Log.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Log.cpp.i
+.PHONY : engine/core/Log.cpp.i
+
+engine/core/Log.s: engine/core/Log.cpp.s
+.PHONY : engine/core/Log.s
+
+# target to generate assembly for a file
+engine/core/Log.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Log.cpp.s
+.PHONY : engine/core/Log.cpp.s
+
+engine/core/Time.o: engine/core/Time.cpp.o
+.PHONY : engine/core/Time.o
+
+# target to build an object file
+engine/core/Time.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Time.cpp.o
+.PHONY : engine/core/Time.cpp.o
+
+engine/core/Time.i: engine/core/Time.cpp.i
+.PHONY : engine/core/Time.i
+
+# target to preprocess a source file
+engine/core/Time.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Time.cpp.i
+.PHONY : engine/core/Time.cpp.i
+
+engine/core/Time.s: engine/core/Time.cpp.s
+.PHONY : engine/core/Time.s
+
+# target to generate assembly for a file
+engine/core/Time.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/core/Time.cpp.s
+.PHONY : engine/core/Time.cpp.s
+
+engine/math/Transform.o: engine/math/Transform.cpp.o
+.PHONY : engine/math/Transform.o
+
+# target to build an object file
+engine/math/Transform.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/math/Transform.cpp.o
+.PHONY : engine/math/Transform.cpp.o
+
+engine/math/Transform.i: engine/math/Transform.cpp.i
+.PHONY : engine/math/Transform.i
+
+# target to preprocess a source file
+engine/math/Transform.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/math/Transform.cpp.i
+.PHONY : engine/math/Transform.cpp.i
+
+engine/math/Transform.s: engine/math/Transform.cpp.s
+.PHONY : engine/math/Transform.s
+
+# target to generate assembly for a file
+engine/math/Transform.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/math/Transform.cpp.s
+.PHONY : engine/math/Transform.cpp.s
+
+engine/platform/Window.o: engine/platform/Window.cpp.o
+.PHONY : engine/platform/Window.o
+
+# target to build an object file
+engine/platform/Window.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/platform/Window.cpp.o
+.PHONY : engine/platform/Window.cpp.o
+
+engine/platform/Window.i: engine/platform/Window.cpp.i
+.PHONY : engine/platform/Window.i
+
+# target to preprocess a source file
+engine/platform/Window.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/platform/Window.cpp.i
+.PHONY : engine/platform/Window.cpp.i
+
+engine/platform/Window.s: engine/platform/Window.cpp.s
+.PHONY : engine/platform/Window.s
+
+# target to generate assembly for a file
+engine/platform/Window.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/platform/Window.cpp.s
+.PHONY : engine/platform/Window.cpp.s
+
+engine/render/Camera.o: engine/render/Camera.cpp.o
+.PHONY : engine/render/Camera.o
+
+# target to build an object file
+engine/render/Camera.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Camera.cpp.o
+.PHONY : engine/render/Camera.cpp.o
+
+engine/render/Camera.i: engine/render/Camera.cpp.i
+.PHONY : engine/render/Camera.i
+
+# target to preprocess a source file
+engine/render/Camera.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Camera.cpp.i
+.PHONY : engine/render/Camera.cpp.i
+
+engine/render/Camera.s: engine/render/Camera.cpp.s
+.PHONY : engine/render/Camera.s
+
+# target to generate assembly for a file
+engine/render/Camera.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Camera.cpp.s
+.PHONY : engine/render/Camera.cpp.s
+
+engine/render/Device.o: engine/render/Device.cpp.o
+.PHONY : engine/render/Device.o
+
+# target to build an object file
+engine/render/Device.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Device.cpp.o
+.PHONY : engine/render/Device.cpp.o
+
+engine/render/Device.i: engine/render/Device.cpp.i
+.PHONY : engine/render/Device.i
+
+# target to preprocess a source file
+engine/render/Device.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Device.cpp.i
+.PHONY : engine/render/Device.cpp.i
+
+engine/render/Device.s: engine/render/Device.cpp.s
+.PHONY : engine/render/Device.s
+
+# target to generate assembly for a file
+engine/render/Device.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Device.cpp.s
+.PHONY : engine/render/Device.cpp.s
+
+engine/render/Mesh.o: engine/render/Mesh.cpp.o
+.PHONY : engine/render/Mesh.o
+
+# target to build an object file
+engine/render/Mesh.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Mesh.cpp.o
+.PHONY : engine/render/Mesh.cpp.o
+
+engine/render/Mesh.i: engine/render/Mesh.cpp.i
+.PHONY : engine/render/Mesh.i
+
+# target to preprocess a source file
+engine/render/Mesh.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Mesh.cpp.i
+.PHONY : engine/render/Mesh.cpp.i
+
+engine/render/Mesh.s: engine/render/Mesh.cpp.s
+.PHONY : engine/render/Mesh.s
+
+# target to generate assembly for a file
+engine/render/Mesh.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Mesh.cpp.s
+.PHONY : engine/render/Mesh.cpp.s
+
+engine/render/Pipeline.o: engine/render/Pipeline.cpp.o
+.PHONY : engine/render/Pipeline.o
+
+# target to build an object file
+engine/render/Pipeline.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Pipeline.cpp.o
+.PHONY : engine/render/Pipeline.cpp.o
+
+engine/render/Pipeline.i: engine/render/Pipeline.cpp.i
+.PHONY : engine/render/Pipeline.i
+
+# target to preprocess a source file
+engine/render/Pipeline.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Pipeline.cpp.i
+.PHONY : engine/render/Pipeline.cpp.i
+
+engine/render/Pipeline.s: engine/render/Pipeline.cpp.s
+.PHONY : engine/render/Pipeline.s
+
+# target to generate assembly for a file
+engine/render/Pipeline.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Pipeline.cpp.s
+.PHONY : engine/render/Pipeline.cpp.s
+
+engine/render/Renderer.o: engine/render/Renderer.cpp.o
+.PHONY : engine/render/Renderer.o
+
+# target to build an object file
+engine/render/Renderer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Renderer.cpp.o
+.PHONY : engine/render/Renderer.cpp.o
+
+engine/render/Renderer.i: engine/render/Renderer.cpp.i
+.PHONY : engine/render/Renderer.i
+
+# target to preprocess a source file
+engine/render/Renderer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Renderer.cpp.i
+.PHONY : engine/render/Renderer.cpp.i
+
+engine/render/Renderer.s: engine/render/Renderer.cpp.s
+.PHONY : engine/render/Renderer.s
+
+# target to generate assembly for a file
+engine/render/Renderer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Renderer.cpp.s
+.PHONY : engine/render/Renderer.cpp.s
+
+engine/render/Swapchain.o: engine/render/Swapchain.cpp.o
+.PHONY : engine/render/Swapchain.o
+
+# target to build an object file
+engine/render/Swapchain.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Swapchain.cpp.o
+.PHONY : engine/render/Swapchain.cpp.o
+
+engine/render/Swapchain.i: engine/render/Swapchain.cpp.i
+.PHONY : engine/render/Swapchain.i
+
+# target to preprocess a source file
+engine/render/Swapchain.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Swapchain.cpp.i
+.PHONY : engine/render/Swapchain.cpp.i
+
+engine/render/Swapchain.s: engine/render/Swapchain.cpp.s
+.PHONY : engine/render/Swapchain.s
+
+# target to generate assembly for a file
+engine/render/Swapchain.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/render/Swapchain.cpp.s
+.PHONY : engine/render/Swapchain.cpp.s
+
+engine/scene/Scene.o: engine/scene/Scene.cpp.o
+.PHONY : engine/scene/Scene.o
+
+# target to build an object file
+engine/scene/Scene.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/scene/Scene.cpp.o
+.PHONY : engine/scene/Scene.cpp.o
+
+engine/scene/Scene.i: engine/scene/Scene.cpp.i
+.PHONY : engine/scene/Scene.i
+
+# target to preprocess a source file
+engine/scene/Scene.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/scene/Scene.cpp.i
+.PHONY : engine/scene/Scene.cpp.i
+
+engine/scene/Scene.s: engine/scene/Scene.cpp.s
+.PHONY : engine/scene/Scene.s
+
+# target to generate assembly for a file
+engine/scene/Scene.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/engine/scene/Scene.cpp.s
+.PHONY : engine/scene/Scene.cpp.s
+
+game/solar_system/SolarSceneBuilder.o: game/solar_system/SolarSceneBuilder.cpp.o
+.PHONY : game/solar_system/SolarSceneBuilder.o
+
+# target to build an object file
+game/solar_system/SolarSceneBuilder.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/game/solar_system/SolarSceneBuilder.cpp.o
+.PHONY : game/solar_system/SolarSceneBuilder.cpp.o
+
+game/solar_system/SolarSceneBuilder.i: game/solar_system/SolarSceneBuilder.cpp.i
+.PHONY : game/solar_system/SolarSceneBuilder.i
+
+# target to preprocess a source file
+game/solar_system/SolarSceneBuilder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/game/solar_system/SolarSceneBuilder.cpp.i
+.PHONY : game/solar_system/SolarSceneBuilder.cpp.i
+
+game/solar_system/SolarSceneBuilder.s: game/solar_system/SolarSceneBuilder.cpp.s
+.PHONY : game/solar_system/SolarSceneBuilder.s
+
+# target to generate assembly for a file
+game/solar_system/SolarSceneBuilder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/game/solar_system/SolarSceneBuilder.cpp.s
+.PHONY : game/solar_system/SolarSceneBuilder.cpp.s
+
+game/solar_system/SolarSystemGame.o: game/solar_system/SolarSystemGame.cpp.o
+.PHONY : game/solar_system/SolarSystemGame.o
+
+# target to build an object file
+game/solar_system/SolarSystemGame.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/game/solar_system/SolarSystemGame.cpp.o
+.PHONY : game/solar_system/SolarSystemGame.cpp.o
+
+game/solar_system/SolarSystemGame.i: game/solar_system/SolarSystemGame.cpp.i
+.PHONY : game/solar_system/SolarSystemGame.i
+
+# target to preprocess a source file
+game/solar_system/SolarSystemGame.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/game/solar_system/SolarSystemGame.cpp.i
+.PHONY : game/solar_system/SolarSystemGame.cpp.i
+
+game/solar_system/SolarSystemGame.s: game/solar_system/SolarSystemGame.cpp.s
+.PHONY : game/solar_system/SolarSystemGame.s
+
+# target to generate assembly for a file
+game/solar_system/SolarSystemGame.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/game/solar_system/SolarSystemGame.cpp.s
+.PHONY : game/solar_system/SolarSystemGame.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -155,7 +517,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -163,7 +525,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 # Help Target
@@ -175,7 +537,51 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... Shaders"
-	@echo "... VulkanTest"
+	@echo "... MaxEngine"
+	@echo "... maxengine_engine"
+	@echo "... maxengine_game"
+	@echo "... engine/core/Application.o"
+	@echo "... engine/core/Application.i"
+	@echo "... engine/core/Application.s"
+	@echo "... engine/core/Log.o"
+	@echo "... engine/core/Log.i"
+	@echo "... engine/core/Log.s"
+	@echo "... engine/core/Time.o"
+	@echo "... engine/core/Time.i"
+	@echo "... engine/core/Time.s"
+	@echo "... engine/math/Transform.o"
+	@echo "... engine/math/Transform.i"
+	@echo "... engine/math/Transform.s"
+	@echo "... engine/platform/Window.o"
+	@echo "... engine/platform/Window.i"
+	@echo "... engine/platform/Window.s"
+	@echo "... engine/render/Camera.o"
+	@echo "... engine/render/Camera.i"
+	@echo "... engine/render/Camera.s"
+	@echo "... engine/render/Device.o"
+	@echo "... engine/render/Device.i"
+	@echo "... engine/render/Device.s"
+	@echo "... engine/render/Mesh.o"
+	@echo "... engine/render/Mesh.i"
+	@echo "... engine/render/Mesh.s"
+	@echo "... engine/render/Pipeline.o"
+	@echo "... engine/render/Pipeline.i"
+	@echo "... engine/render/Pipeline.s"
+	@echo "... engine/render/Renderer.o"
+	@echo "... engine/render/Renderer.i"
+	@echo "... engine/render/Renderer.s"
+	@echo "... engine/render/Swapchain.o"
+	@echo "... engine/render/Swapchain.i"
+	@echo "... engine/render/Swapchain.s"
+	@echo "... engine/scene/Scene.o"
+	@echo "... engine/scene/Scene.i"
+	@echo "... engine/scene/Scene.s"
+	@echo "... game/solar_system/SolarSceneBuilder.o"
+	@echo "... game/solar_system/SolarSceneBuilder.i"
+	@echo "... game/solar_system/SolarSceneBuilder.s"
+	@echo "... game/solar_system/SolarSystemGame.o"
+	@echo "... game/solar_system/SolarSystemGame.i"
+	@echo "... game/solar_system/SolarSystemGame.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

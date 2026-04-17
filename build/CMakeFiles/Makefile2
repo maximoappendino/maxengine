@@ -54,20 +54,24 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/maximo/000/maxengine
+CMAKE_SOURCE_DIR = /home/maximo/GitHub/maximoappendino/maxengine
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/maximo/000/maxengine/build
+CMAKE_BINARY_DIR = /home/maximo/GitHub/maximoappendino/maxengine/build
 
 #=============================================================================
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/VulkanTest.dir/all
+all: CMakeFiles/maxengine_engine.dir/all
+all: CMakeFiles/maxengine_game.dir/all
+all: CMakeFiles/MaxEngine.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/VulkanTest.dir/codegen
+codegen: CMakeFiles/maxengine_engine.dir/codegen
+codegen: CMakeFiles/maxengine_game.dir/codegen
+codegen: CMakeFiles/MaxEngine.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -75,41 +79,109 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/VulkanTest.dir/clean
+clean: CMakeFiles/maxengine_engine.dir/clean
+clean: CMakeFiles/maxengine_game.dir/clean
+clean: CMakeFiles/MaxEngine.dir/clean
 clean: CMakeFiles/Shaders.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/VulkanTest.dir
+# Target rules for target CMakeFiles/maxengine_engine.dir
 
 # All Build rule for target.
-CMakeFiles/VulkanTest.dir/all: CMakeFiles/Shaders.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/000/maxengine/build/CMakeFiles --progress-num=3,4 "Built target VulkanTest"
-.PHONY : CMakeFiles/VulkanTest.dir/all
+CMakeFiles/maxengine_engine.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=5,6,7,8,9,10,11,12,13,14,15,16,17 "Built target maxengine_engine"
+.PHONY : CMakeFiles/maxengine_engine.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/VulkanTest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/000/maxengine/build/CMakeFiles 4
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/VulkanTest.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/000/maxengine/build/CMakeFiles 0
-.PHONY : CMakeFiles/VulkanTest.dir/rule
+CMakeFiles/maxengine_engine.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 13
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/maxengine_engine.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 0
+.PHONY : CMakeFiles/maxengine_engine.dir/rule
 
 # Convenience name for target.
-VulkanTest: CMakeFiles/VulkanTest.dir/rule
-.PHONY : VulkanTest
+maxengine_engine: CMakeFiles/maxengine_engine.dir/rule
+.PHONY : maxengine_engine
 
 # codegen rule for target.
-CMakeFiles/VulkanTest.dir/codegen: CMakeFiles/Shaders.dir/all
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/000/maxengine/build/CMakeFiles --progress-num=3,4 "Finished codegen for target VulkanTest"
-.PHONY : CMakeFiles/VulkanTest.dir/codegen
+CMakeFiles/maxengine_engine.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=5,6,7,8,9,10,11,12,13,14,15,16,17 "Finished codegen for target maxengine_engine"
+.PHONY : CMakeFiles/maxengine_engine.dir/codegen
 
 # clean rule for target.
-CMakeFiles/VulkanTest.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanTest.dir/build.make CMakeFiles/VulkanTest.dir/clean
-.PHONY : CMakeFiles/VulkanTest.dir/clean
+CMakeFiles/maxengine_engine.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_engine.dir/build.make CMakeFiles/maxengine_engine.dir/clean
+.PHONY : CMakeFiles/maxengine_engine.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/maxengine_game.dir
+
+# All Build rule for target.
+CMakeFiles/maxengine_game.dir/all: CMakeFiles/maxengine_engine.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=18,19,20 "Built target maxengine_game"
+.PHONY : CMakeFiles/maxengine_game.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/maxengine_game.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 16
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/maxengine_game.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 0
+.PHONY : CMakeFiles/maxengine_game.dir/rule
+
+# Convenience name for target.
+maxengine_game: CMakeFiles/maxengine_game.dir/rule
+.PHONY : maxengine_game
+
+# codegen rule for target.
+CMakeFiles/maxengine_game.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=18,19,20 "Finished codegen for target maxengine_game"
+.PHONY : CMakeFiles/maxengine_game.dir/codegen
+
+# clean rule for target.
+CMakeFiles/maxengine_game.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/maxengine_game.dir/build.make CMakeFiles/maxengine_game.dir/clean
+.PHONY : CMakeFiles/maxengine_game.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/MaxEngine.dir
+
+# All Build rule for target.
+CMakeFiles/MaxEngine.dir/all: CMakeFiles/maxengine_engine.dir/all
+CMakeFiles/MaxEngine.dir/all: CMakeFiles/maxengine_game.dir/all
+CMakeFiles/MaxEngine.dir/all: CMakeFiles/Shaders.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=1,2 "Built target MaxEngine"
+.PHONY : CMakeFiles/MaxEngine.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/MaxEngine.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 20
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/MaxEngine.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 0
+.PHONY : CMakeFiles/MaxEngine.dir/rule
+
+# Convenience name for target.
+MaxEngine: CMakeFiles/MaxEngine.dir/rule
+.PHONY : MaxEngine
+
+# codegen rule for target.
+CMakeFiles/MaxEngine.dir/codegen: CMakeFiles/Shaders.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=1,2 "Finished codegen for target MaxEngine"
+.PHONY : CMakeFiles/MaxEngine.dir/codegen
+
+# clean rule for target.
+CMakeFiles/MaxEngine.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MaxEngine.dir/build.make CMakeFiles/MaxEngine.dir/clean
+.PHONY : CMakeFiles/MaxEngine.dir/clean
 
 #=============================================================================
 # Target rules for target CMakeFiles/Shaders.dir
@@ -118,14 +190,14 @@ CMakeFiles/VulkanTest.dir/clean:
 CMakeFiles/Shaders.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Shaders.dir/build.make CMakeFiles/Shaders.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Shaders.dir/build.make CMakeFiles/Shaders.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/000/maxengine/build/CMakeFiles --progress-num=1,2 "Built target Shaders"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=3,4 "Built target Shaders"
 .PHONY : CMakeFiles/Shaders.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Shaders.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/000/maxengine/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Shaders.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/000/maxengine/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles 0
 .PHONY : CMakeFiles/Shaders.dir/rule
 
 # Convenience name for target.
@@ -135,7 +207,7 @@ Shaders: CMakeFiles/Shaders.dir/rule
 # codegen rule for target.
 CMakeFiles/Shaders.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Shaders.dir/build.make CMakeFiles/Shaders.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/000/maxengine/build/CMakeFiles --progress-num=1,2 "Finished codegen for target Shaders"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/maximo/GitHub/maximoappendino/maxengine/build/CMakeFiles --progress-num=3,4 "Finished codegen for target Shaders"
 .PHONY : CMakeFiles/Shaders.dir/codegen
 
 # clean rule for target.

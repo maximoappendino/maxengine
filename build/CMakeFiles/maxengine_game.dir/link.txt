@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmaxengine_game.a CMakeFiles/maxengine_game.dir/game/solar_system/SolarSceneBuilder.cpp.o CMakeFiles/maxengine_game.dir/game/solar_system/SolarSystemGame.cpp.o
+/usr/bin/ranlib libmaxengine_game.a

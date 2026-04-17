@@ -1,0 +1,92 @@
+[
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/core/Application.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/core/Application.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/core/Application.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/core/Application.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/core/Log.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/core/Log.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/core/Log.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/core/Log.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/core/Time.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/core/Time.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/core/Time.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/core/Time.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/platform/Window.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/platform/Window.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/platform/Window.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/platform/Window.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/render/Device.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/render/Device.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/render/Device.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/render/Device.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/render/Swapchain.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/render/Swapchain.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/render/Swapchain.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/render/Swapchain.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/render/Pipeline.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/render/Pipeline.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/render/Pipeline.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/render/Pipeline.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/render/Renderer.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/render/Renderer.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/render/Renderer.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/render/Renderer.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/render/Mesh.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/render/Mesh.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/render/Mesh.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/render/Mesh.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/render/Camera.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/render/Camera.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/render/Camera.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/render/Camera.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/math/Transform.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/math/Transform.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/math/Transform.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/math/Transform.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_engine.dir/engine/scene/Scene.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/engine/scene/Scene.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/engine/scene/Scene.cpp",
+  "output": "CMakeFiles/maxengine_engine.dir/engine/scene/Scene.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_game.dir/game/solar_system/SolarSceneBuilder.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/game/solar_system/SolarSceneBuilder.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/game/solar_system/SolarSceneBuilder.cpp",
+  "output": "CMakeFiles/maxengine_game.dir/game/solar_system/SolarSceneBuilder.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/maxengine_game.dir/game/solar_system/SolarSystemGame.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/game/solar_system/SolarSystemGame.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/game/solar_system/SolarSystemGame.cpp",
+  "output": "CMakeFiles/maxengine_game.dir/game/solar_system/SolarSystemGame.cpp.o"
+},
+{
+  "directory": "/home/maximo/GitHub/maximoappendino/maxengine/build",
+  "command": "/usr/bin/c++  -isystem /home/maximo/000/vulkanSDK/1.4.341.1/x86_64/include -std=gnu++17 -o CMakeFiles/MaxEngine.dir/main.cpp.o -c /home/maximo/GitHub/maximoappendino/maxengine/main.cpp",
+  "file": "/home/maximo/GitHub/maximoappendino/maxengine/main.cpp",
+  "output": "CMakeFiles/MaxEngine.dir/main.cpp.o"
+}
+]
